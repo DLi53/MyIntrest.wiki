@@ -1,8 +1,8 @@
 ## Welcome to the FullStackProject wiki!
 
-https://www.pinterest.com/
+myintrest.herokuapp.com
 
-# imStresst
+# MyIntrest
 
 * [MVP List](https://github.com/DLi53/FullStackProject/wiki/MVP-List)
 * [Schema](https://github.com/DLi53/FullStackProject/wiki/Schema)
